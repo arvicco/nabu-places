@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- 2026-12-20 · `namespaces.yml`: + `syriaca` — the Syriac Gazetteer
+  of Syriaca.org (srophe/syriaca-data; CC BY 3.0 per record, some
+  records CC BY 4.0). Id shape `\d+` (the numeric place ids); the URI
+  template is the gazetteer's own `http://syriaca.org/place/{id}`
+  record URI. Consumer: Nabu derives a place index from the 3,485
+  gazetteer records, 589 of them crosswalked by the records themselves
+  to Pleiades or Trismegistos ids, and its place cards print
+  `syriaca:<n>` identifiers.
+
 - 2026-10-21 · `names.yml`: seven new source sections + an `aes`
   insert — 558 rows deciding 12,122 of 12,262 placed documents in the
   consumer's newest place-axis sections, every ref (Wikidata, GeoNames
